@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Web Students</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+        />
+    </head>
+
+    <body class="bg-light">
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container">
+                <a class="navbar-brand fw-bold text-primary" href="#">Geeks</a>
+                <button
+                    class="navbar-toggler"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navMenu"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <!-- LINK MENU -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Browse</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Landings</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Pages</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Accounts</a>
+                        </li>
+
+                        <!-- NOTIFICA -->
+                        <li class="nav-item ms-3 me-3">
+                            <a class="nav-link position-relative" href="#">
+                                <i class="bi bi-bell fs-5"></i>
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle p-1 bg-primary border border-light rounded-circle"
+                                ></span>
+                            </a>
+                        </li>
+
+                        <!-- PROFILO DROPDOWN -->
+                        <li class="nav-item dropdown">
+                            <a
+                                class="nav-link p-0 border-0 bg-transparent"
+                                href="#"
+                                role="button"
+                                data-bs-toggle="dropdown"
+                            >
+                                <div class="position-relative">
+                                    <img
+                                        src="/assets/avatar-1.jpg"
+                                        class="rounded-circle"
+                                        width="40"
+                                        height="40"
+                                    />
+                                    <span
+                                        class="position-absolute bottom-0 end-0 p-1 bg-success border border-white rounded-circle"
+                                    ></span>
+                                </div>
+                            </a>
+
+                            <!-- MENU DROPDOWN -->
+                            <div
+                                class="dropdown-menu dropdown-menu-end shadow-lg border-0 p-0"
+                                style="width: 280px; border-radius: 15px"
+                            >
+                                <!-- HEADER -->
+                                <div
+                                    class="p-3 border-bottom d-flex align-items-center"
+                                >
+                                    <div class="position-relative me-3">
+                                        <img
+                                            src="./assets/avatar-1.jpg"
+                                            class="rounded-circle"
+                                            width="60"
+                                            height="60"
+                                        />
+                                        <span
+                                            class="position-absolute bottom-0 end-0 p-1 bg-success border border-white rounded-circle"
+                                        ></span>
+                                    </div>
+                                    <div>
+                                        <h6 class="mb-0 fw-bold">
+                                            Annette Black
+                                        </h6>
+                                        <small class="text-muted"
+                                            >annette@geeksui.com</small
+                                        >
+                                    </div>
+                                </div>
+
+                                <!-- LINKS -->
+                                <a class="dropdown-item py-3" href="#">
+                                    <i class="bi bi-person me-2"></i>
+                                    Profile
+                                </a>
+
+                                <a class="dropdown-item py-3" href="#">
+                                    <i class="bi bi-star me-2"></i>
+                                    Subscription
+                                </a>
+
+                                <a class="dropdown-item py-3" href="#">
+                                    <i class="bi bi-gear me-2"></i> Settings
+                                </a>
+
+                                <hr class="dropdown-divider" />
+
+                                <a class="dropdown-item py-3" href="#">
+                                    <i class="bi bi-power me-2"></i> Sign Out
+                                </a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- HERO SECTION -->
+        <section
+            class="pt-5 text-white"
+            style="background: linear-gradient(90deg, #6f42c1, #6610f2)"
+        >
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <h1 class="fw-bold">Welcome Web Students!</h1>
+                        <p class="lead">
+                            Hand-picked Instructor and expertly crafted courses.
+                        </p>
+                        <button class="btn btn-success me-2">
+                            Browse Courses
+                        </button>
+                        <button class="btn btn-light">
+                            Are You Instructor?
+                        </button>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <img src="./assets/hero-img.png" class="img-fluid" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURE BAR -->
+        <section class="bg-white py-4 border-bottom">
+            <div class="container">
+                <div class="row text-center">
+                    <div class="col-md-4">
+                        <h6 class="fw-bold">30,000 online courses</h6>
+                        <small class="text-muted"
+                            >Enjoy a variety of fresh topics</small
+                        >
+                    </div>
+                    <div class="col-md-4">
+                        <h6 class="fw-bold">Expert instruction</h6>
+                        <small class="text-muted"
+                            >Find the right instructor</small
+                        >
+                    </div>
+                    <div class="col-md-4">
+                        <h6 class="fw-bold">Lifetime access</h6>
+                        <small class="text-muted">Learn on your schedule</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSES SECTION -->
+        <section class="py-5">
+            <div class="container">
+                <h3 class="mb-4">Recommended to you</h3>
+
+                <div class="row g-4">
+                    <!-- CARD -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 shadow-sm">
+                            <img
+                                src="./assets/course-graphql.jpg"
+                                class="card-img-top img-fluid"
+                                alt="GraphQL Course"
+                            />
+
+                            <div class="card-body">
+                                <h6 class="fw-bold">GraphQL</h6>
+                                <p class="small text-muted">2h 40m • Advance</p>
+                                <p class="fw-bold">$500</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 shadow-sm">
+                            <img
+                                src="./assets/course-javascript.jpg"
+                                class="card-img-top img-fluid"
+                                alt="GraphQL Course"
+                            />
+
+                            <div class="card-body">
+                                <h6 class="fw-bold">Javascript</h6>
+                                <p class="small text-muted">2h 40m • Advance</p>
+                                <p class="fw-bold">$500</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 shadow-sm">
+                            <img
+                                src="./assets/course-node.jpg"
+                                class="card-img-top img-fluid"
+                                alt="GraphQL Course"
+                            />
+
+                            <div class="card-body">
+                                <h6 class="fw-bold">Node</h6>
+                                <p class="small text-muted">2h 40m • Advance</p>
+                                <p class="fw-bold">$500</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 shadow-sm">
+                            <img
+                                src="./assets/course-laravel.jpg"
+                                class="card-img-top img-fluid"
+                                alt="GraphQL Course"
+                            />
+
+                            <div class="card-body">
+                                <h6 class="fw-bold">Laravel</h6>
+                                <p class="small text-muted">2h 40m • Advance</p>
+                                <p class="fw-bold">$500</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5">
+            <div class="container">
+                <h3 class="mb-4">Most Popular</h3>
+
+                <div class="row g-4">
+                    <!-- CARD -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 shadow-sm">
+                            <img
+                                src="./assets/course-html.jpg"
+                                class="card-img-top img-fluid"
+                                alt="GraphQL Course"
+                            />
+
+                            <div class="card-body">
+                                <h6 class="fw-bold">HTML</h6>
+                                <p class="small text-muted">2h 40m • Advance</p>
+                                <p class="fw-bold">$500</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 shadow-sm">
+                            <img
+                                src="./assets/course-javascript.jpg"
+                                class="card-img-top img-fluid"
+                                alt="GraphQL Course"
+                            />
+
+                            <div class="card-body">
+                                <h6 class="fw-bold">Javascript</h6>
+                                <p class="small text-muted">2h 40m • Advance</p>
+                                <p class="fw-bold">$500</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 shadow-sm">
+                            <img
+                                src="./assets/course-node.jpg"
+                                class="card-img-top img-fluid"
+                                alt="GraphQL Course"
+                            />
+
+                            <div class="card-body">
+                                <h6 class="fw-bold">Node</h6>
+                                <p class="small text-muted">2h 40m • Advance</p>
+                                <p class="fw-bold">$500</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 shadow-sm">
+                            <img
+                                src="./assets/course-react.jpg"
+                                class="card-img-top img-fluid"
+                                alt="GraphQL Course"
+                            />
+
+                            <div class="card-body">
+                                <h6 class="fw-bold">React</h6>
+                                <p class="small text-muted">2h 40m • Advance</p>
+                                <p class="fw-bold">$500</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-5">
+            <div class="container">
+                <h3 class="mb-4">Trending</h3>
+
+                <div class="row g-4">
+                    <!-- CARD -->
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 shadow-sm">
+                            <img
+                                src="./assets/course-gatsby.jpg"
+                                class="card-img-top img-fluid"
+                                alt="GraphQL Course"
+                            />
+
+                            <div class="card-body">
+                                <h6 class="fw-bold">Gatsby</h6>
+                                <p class="small text-muted">2h 40m • Advance</p>
+                                <p class="fw-bold">$500</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 shadow-sm">
+                            <img
+                                src="./assets/course-html.jpg"
+                                class="card-img-top img-fluid"
+                                alt="GraphQL Course"
+                            />
+
+                            <div class="card-body">
+                                <h6 class="fw-bold">HTML5</h6>
+                                <p class="small text-muted">2h 40m • Advance</p>
+                                <p class="fw-bold">$500</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 shadow-sm">
+                            <img
+                                src="./assets/course-node.jpg"
+                                class="card-img-top img-fluid"
+                                alt="GraphQL Course"
+                            />
+
+                            <div class="card-body">
+                                <h6 class="fw-bold">Node</h6>
+                                <p class="small text-muted">2h 40m • Advance</p>
+                                <p class="fw-bold">$500</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 shadow-sm">
+                            <img
+                                src="./assets/course-laravel.jpg"
+                                class="card-img-top img-fluid"
+                                alt="GraphQL Course"
+                            />
+
+                            <div class="card-body">
+                                <h6 class="fw-bold">Laravel</h6>
+                                <p class="small text-muted">2h 40m • Advance</p>
+                                <p class="fw-bold">$500</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="bg-white border-top py-4">
+            <div class="container d-flex justify-content-between">
+                <small>© 2026 Geeks. All Rights Reserved.</small>
+                <div>
+                    <a href="#" class="text-muted me-3">Privacy</a>
+                    <a href="#" class="text-muted me-3">Terms</a>
+                    <a href="#" class="text-muted">Support</a>
+                </div>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
